@@ -1,0 +1,4 @@
+[
+  "tests/metamorphic_engine.py::test_mr1_permutation_invariance",
+  "tests/metamorphic_engine.py::test_mr2_attribute_invariance"
+]
